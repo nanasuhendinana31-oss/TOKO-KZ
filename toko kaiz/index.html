@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOKO KAIZER</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h1 {
+            font-size: 24px;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+        }
+
+        .navbar ul li {
+            margin-left: 20px;
+            cursor: pointer;
+        }
+
+        /* Banner */
+        .banner {
+            background: url('https://via.placeholder.com/1200x300') no-repeat center;
+            background-size: cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgb(0, 0, 0);
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        /* Produk */
+        .container {
+            padding: 40px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .btn {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #219150;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1>TokoKu</h1>
+        <ul>
+            <li>Home</li>
+            <li>Produk</li>
+            <li>Kontak</li>
+        </ul>
+    </div>
+
+    <!-- Banner -->
+    <div class="banner">
+        Selamat Datang di Toko KZ
+    </div>
+
+    <!-- Produk -->
+    <div class="container">
+        <h2>TOKO KZ</h2>
+        <br>
+
+        <div class="products">
+            <div class="card">
+                <img src="gambar/headphone-hitam.jpeg" alt="headphone">
+                <h3>headphone hitam</h3>
+                <p class="price">Rp 799.000</p>
+                <button class="btn">Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="gambar/jam-tangan-putih.jpeg" alt="jam-tangan">
+                <h3>jam tangan putih</h3>
+                <p class="price">Rp 500.000</p>
+                <button class="btn">Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="gambar/kamera-retro.jpeg" alt="kamera">
+                <h3>kamera retro</h3>
+                <p class="price">Rp 1.500.000</p>
+                <button class="btn">Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="gambar/sepatu-nike-merah.jpeg" alt="sepatu-nike">
+                <h3>sepatu nike merah</h3>
+                <p class="price">Rp 2.999.000</p>
+                <button class="btn">Beli</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        &copy; 2026 TokoKu - Semua Hak Dilindungi
+    </div>
+
+</body>
+</html>
